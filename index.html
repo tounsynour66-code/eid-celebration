@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eid Mubarak - Un Message Spécial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ÉCRAN 1 : LE RIDEAU D'ENTRÉE IMMERSIF (Active la Musique) -->
+    <div id="welcome-overlay" class="welcome-overlay">
+        <div class="welcome-content">
+            <div class="moon-icon">🌙</div>
+            <h1 class="welcome-title">Tu as reçu un message précieux...</h1>
+            <p class="welcome-lead">Installe-toi confortablement, monte le son et découvre ce qui t'attend.</p>
+            <button class="enter-btn" onclick="openSite()">✨ Ouvrir le message ✨</button>
+        </div>
+    </div>
+
+    <!-- ÉCRAN 2 : L'INTERFACE PRINCIPALE CLIGNOTANTE -->
+    <!-- Effets de fond -->
+    <div class="glow-orb orb-purple"></div>
+    <div class="glow-orb orb-blue"></div>
+
+    <div class="light-string">
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+        <div class="bulb"></div>
+    </div>
+
+    <!-- Lecteur Audio Caché -->
+     <!-- AUDIO ENGINE -->
+<audio id="eid-song" loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+   
+
+    <!-- Conteneur Principal Découpé -->
+    <main class="celebration-container">
+        
+        <!-- Côté Gauche : Lecteur & Musique -->
+        <section class="media-side">
+            <div class="track-info">
+                <span class="badge-live">LECTURE EN COURS</span>
+                <h2 class="song-title">Eidun Saeed</h2>
+                <p class="song-artist">Maher Zain ft. Mesut Kurtis</p>
+            </div>
+
+            <div class="disc-wrapper">
+                <div class="vinyl-disc" id="vinyl">
+                    <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?q=80&w=600" alt="Eid Cover" class="vinyl-art">
+                </div>
+            </div>
+
+            <button class="control-btn" id="audio-control-btn" onclick="toggleMusic()">
+                Couper le son 🔇
+            </button>
+        </section>
+
+        <!-- Côté Droit : Ton grand message personnalisé -->
+        <section class="message-side">
+            <div class="scroll-gradient-top"></div>
+            <div class="message-scroller">
+                
+                <h3 class="letter-greeting">À ceux qui rendent ma vie plus belle, ❤️</h3>
+                
+                <p class="letter-paragraph">
+                    L'Aïd est enfin là, et en ce jour si particulier, mes premières pensées se tournent immédiatement vers vous. Les journées de révisions intenses, les moments de doute, les fous rires partagés... rien n'aurait été le même sans votre soutien et votre présence précieuse à mes côtés.
+                </p>
+
+                <p class="letter-paragraph highlight-text">
+                    "Kul 'am wa antum bi-khair" — Que chaque année vous trouve en excellente santé, le cœur léger et l'esprit serein. 
+                </p>
+
+                <p class="letter-paragraph">
+                    Je demande à Allah d'accepter nos meilleures actions, d'effacer nos peines passées et de parsemer notre avenir de réussite éclatante, de paix profonde et de bonheur infini. Que vos maisons débordent de joie, de rires et de douceurs partagées en famille aujourd'hui !
+                </p>
+
+                <div class="letter-signature">
+                    <p>Avec tout mon amour,</p>
+                    <span class="signature-name">Nour</span>
+                </div>
+
+            </div>
+            <div class="scroll-gradient-bottom"></div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
